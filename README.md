@@ -1,5 +1,5 @@
 # ckmp
-C Kitty Music Player. ckmp is a simple lightweight local music player. ITS ENTIRELY VIBECODED ! 
+C Kitty Music Player. ckmp is a simple lightweight local music player. ITS ENTIRELY VIBECODED (except readme). 
 
 Its a single-file TUI music player made in C language, designed for Kitty and Linux. 
 
@@ -10,7 +10,7 @@ Its a single-file TUI music player made in C language, designed for Kitty and Li
 - `Left/Right` seeks -/+10 seconds.
 - `Space` pauses/resumes.
 - `v` raises volume by 1%, `c` lowers it by 1%.
-- `r` toggles shuffle - basically it randomizes tracks in current tracklist
+- `r` toggles randomizer/shuffle - basically it randomizes tracks in current tracklist
 - `n` plays the next track, `p` plays the previous track. When shuffle/randomizer whatever you wanna call it is on then you shuffle through shuffled playlist if its off then it just skips to another track on tracklist.
 - `q` quits.
 - Embedded cover art is extracted with FFmpeg and rendered directly with the **Kitty graphics protocol**.
