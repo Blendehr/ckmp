@@ -122,8 +122,18 @@ sudo pacman -S ffmpeg
 
 You also need a C compiler to build it (`gcc`/`clang`; normally available via your build toolchain).
 
+
+
+
 ## Build
 
+First, you have to clone repository:
+```sh
+git clone https://github.com/Blendehr/ckmp.git
+cd ckmp
+```
+
+then simply:
 ```sh
 make
 ```
