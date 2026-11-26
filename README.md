@@ -20,7 +20,7 @@ Its a single-file TUI music player made in C language, designed for Kitty and Li
 - If you're stuck on something then `h` opens help menu inside of ckmp.
 - `/` launches options menu
 
-
+<img width="1919" height="1080" alt="ckmpmain" src="https://github.com/user-attachments/assets/aa70d04e-7ead-4364-9346-a00502ca61ca" />
 
 ## ckmp commands
 
@@ -86,10 +86,12 @@ or simply type the name of the preset
 name
 ```
 
+<img width="1919" height="1080" alt="ckmphelp" src="https://github.com/user-attachments/assets/a3be71b1-7c75-4e34-b6db-1ee5061688fd" />
+
 
 ## Artist-aware music list
 
-ckmp tries to avoid repeating the same artist on every row.
+ckmp tries to avoid repeating the same artist on every row. (you can compile without this (below))
 
 **Example:**
 For filenames such as 
