@@ -56,6 +56,9 @@ search name
 ```
 just searches name in the tracklist and moves you there, as simple as that.
 
+<img width="1919" height="1080" alt="searchbar" src="https://github.com/user-attachments/assets/40f0c87f-3b19-4462-bf3e-3e0ac1866e98" />
+
+
 **Presets**
 
 Presets are basically premade commands that you would have to type and they're separated by comma, for example, one of my current preset is 
