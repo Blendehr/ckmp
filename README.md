@@ -42,11 +42,11 @@ adds 2 subfolders and if you type 0 then its just the current folder
 
 Adding a file to tracklist
 ```text
-folder + filename.mp3
+file + filename.mp3
 ```
 or you can also
 ```text
-folder + file*
+file + file*
 ```
 same goes with removing and excluding files from tracklist only just with `-` instead of `+` 
 
